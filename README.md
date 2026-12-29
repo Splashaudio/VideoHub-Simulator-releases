@@ -2,6 +2,7 @@
 
 A pretend Blackmagic Videohub for testing apps such as Patch Cord without the hardware, for **macOS** and **Windows**.
 Choose the port and the number of inputs and outputs (1 to 288), turn it on, and connect to the address shown.
+Blackmagic Videohub Control also finds it by itself: pick it under **Select a Videohub**.
 
 | macOS | Windows |
 |---|---|
